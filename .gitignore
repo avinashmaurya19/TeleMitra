@@ -16,8 +16,10 @@ dist/
 downloads/
 eggs/
 .eggs/
-lib/
-lib64/
+/lib/
+/lib64/
+/backend/lib/
+/backend/lib64/
 parts/
 sdist/
 var/
@@ -44,6 +46,17 @@ ENV/
 .pub-cache/
 .pub/
 frontend/build/
+frontend/android/local.properties
+frontend/android/key.properties
+frontend/android/.gradle/
+frontend/android/app/*.jks
+frontend/android/app/*.keystore
+frontend/ios/Pods/
+frontend/ios/Flutter/ephemeral/
+frontend/ios/Flutter/Generated.xcconfig
+frontend/ios/Flutter/flutter_export_environment.sh
+frontend/ios/Runner/GeneratedPluginRegistrant.*
+**/xcuserdata/
 
 # IDEs
 .idea/
